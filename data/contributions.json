@@ -1,17 +1,17 @@
 {
   "username": "Vedang-tiwari",
-  "generated_at": "2026-11-30T19:07:56Z",
+  "generated_at": "2026-12-02T02:20:59Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-02"
   },
-  "total_contributions": 3091,
-  "active_days": 345,
-  "avg_per_active_day": 9.0,
+  "total_contributions": 3092,
+  "active_days": 346,
+  "avg_per_active_day": 8.9,
   "current_streak": {
-    "length": 44,
-    "start": "2026-10-17",
-    "end": "2026-11-29"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 85,
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 804
+      "total": 805
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1904,6 +1908,16 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-02",
       "count": 0,
       "level": 0
     }
